@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-stadium-blue: #1e3a8a;
+  --color-pitch-dark: #14532d;
+  --color-pitch-light: #166534;
+}
+
+@layer utilities {
+  .stadium-glow {
+    background: radial-gradient(circle at 50% -20%, var(--color-stadium-blue) 0%, transparent 70%);
+  }
+
+  .pitch-perspective {
+    clip-path: polygon(20% 100%, 80% 100%, 65% 0%, 35% 0%);
+    background: linear-gradient(to bottom, var(--color-pitch-light), var(--color-pitch-dark));
+  }
+
+  .menu-item:hover {
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0.08) 0%, transparent 100%);
+    border-left: 4px solid #fde047;
+    padding-left: 36px;
+  }
+
+  .glass {
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .player-shadow {
+    filter: drop-shadow(0 0 40px rgba(56, 189, 248, 0.2));
+  }
+}
